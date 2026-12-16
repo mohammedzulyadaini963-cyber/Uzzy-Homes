@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uzzy Homes | Serviced Apartments, Magodo Phase 2, Lagos</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF8F5;--ink:#1C1C1C;--gold:#C69C6D;--gold-d:#a8814f;--box:#F1EDE7;--line:#e4ddd2;--muted:#6f6a63}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:14px;padding-bottom:72px}
+.serif,h1,h2,h3{font-family:'EB Garamond',Georgia,serif;font-weight:400}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.label{font-size:11px;letter-spacing:.04em;color:var(--muted);margin-bottom:10px}
+.lnk{color:var(--gold-d);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.pad{padding:0 clamp(16px,4vw,48px)}
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;height:34px;display:flex;justify-content:space-between;align-items:stretch;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px);box-sizing:content-box}
+nav .logo{align-self:center;padding-left:clamp(16px,4vw,48px);font:500 12px 'Inter';letter-spacing:.02em}
+nav .r{display:flex;align-items:stretch}
+nav .r a{display:none;align-items:center;padding:0 clamp(18px,3vw,44px);font-size:12px;text-decoration:none;border-left:1px solid var(--line)}
+nav .r a.book{display:flex;background:var(--gold);color:#fff;border:0;padding:0 clamp(20px,3vw,48px);font-weight:500}
+nav .r a.book:hover{background:var(--ink)}
+@media(min-width:700px){nav .r a{display:flex}}
+/* hero */
+.hero{position:relative;min-height:92svh;margin-top:35px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;color:#fff;background:linear-gradient(135deg,#3a3128,#6b5a46);padding:60px 20px 130px}
+.hero .bg{position:absolute;inset:0}
+.hero .bg::after{content:"";position:absolute;inset:0;background:rgba(20,16,12,.5)}
+.hero>*:not(.bg):not(.bar){position:relative}
+.hero h1{font-size:clamp(2rem,5vw,3.1rem);line-height:1.15;max-width:760px}
+.hero p{margin-top:16px;font-size:12px;letter-spacing:.06em;font-weight:300;max-width:620px}
+.hero p i{font-style:normal;color:var(--gold);padding:0 6px}
+.bar{position:absolute;left:clamp(16px,4vw,48px);right:clamp(16px,4vw,48px);bottom:24px;background:var(--bg);color:var(--ink);text-align:left;padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.bar label{display:block;font-size:10px;letter-spacing:.06em;color:var(--muted);margin-bottom:3px}
+.bar input,.bar select{width:100%;font:400 13px 'Inter';padding:9px 8px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:0}
+.bar .full{grid-column:1/-1}
+.bar button{grid-column:1/-1;border:0;background:var(--ink);color:#fff;font:500 12px 'Inter';padding:12px;cursor:pointer;transition:.2s}
+.bar button:hover{background:var(--gold)}
+.msg{grid-column:1/-1;font-size:12px;color:var(--gold-d);min-height:1em}
+@media(min-width:860px){.bar{grid-template-columns:1fr 1fr 1.3fr auto;align-items:end;bottom:32px}.bar .full{grid-column:auto}.bar button{grid-column:auto;padding:10px 26px}}
+/* intro box */
+.intro{background:var(--box);margin:clamp(16px,4vw,48px);padding:clamp(20px,3vw,36px)}
+.intro h2{font-size:clamp(1.4rem,2.4vw,1.9rem);line-height:1.2}
+/* gallery row */
+.gal{display:flex;align-items:flex-end;gap:clamp(8px,2vw,28px);margin-bottom:clamp(40px,7vw,90px)}
+.gal figure{flex:none}
+.gal .im{overflow:hidden;background:linear-gradient(135deg,#d9cdbb,#b89c78)}
+.gal figcaption{font-size:9px;color:var(--muted);margin-top:6px;line-height:1.3}
+.g1{width:25%}.g1 .im{aspect-ratio:1;border:clamp(6px,1.4vw,18px) solid #3b2d24}
+.g2{width:13%}.g2 .im{aspect-ratio:3/4}
+.g3{width:20%}.g3 .im{aspect-ratio:1}
+.g4{width:28%;margin-left:auto}.g4 .im{aspect-ratio:3/4}
+/* about */
+.about{max-width:880px;margin-bottom:clamp(48px,8vw,110px)}
+.about p.big{font-size:clamp(1.35rem,2.6vw,2.1rem);line-height:1.3;margin-bottom:18px}
+.about .sm{font-size:clamp(1rem,1.6vw,1.2rem);line-height:1.4}
+/* apartments */
+.units{display:grid;gap:44px;margin-bottom:clamp(56px,8vw,110px)}
+@media(min-width:860px){.units{grid-template-columns:repeat(3,1fr);gap:28px}}
+.unit{transition:.3s;padding:0}
+.unit.hl{outline:1px solid var(--gold);outline-offset:10px}
+.unit .im{aspect-ratio:4/3;background:linear-gradient(135deg,#d9cdbb,#b89c78);overflow:hidden}
+.unit .im img{transition:.6s}.unit:hover .im img{transform:scale(1.04)}
+.unit h3{font-size:1.55rem;line-height:1.15;margin:16px 0 4px}
+.unit .price{font:500 1.25rem 'EB Garamond',serif;color:var(--gold-d)}
+.unit .price small{font:300 11px 'Inter';color:var(--muted)}
+.unit p{color:var(--muted);font-size:13px;margin:8px 0 16px}
+.calc{border-top:1px solid var(--line);padding-top:14px}
+.row{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;font-size:12px}
+.step{display:flex;align-items:center;border:1px solid var(--line)}
+.step button{width:34px;height:34px;border:0;background:none;font-size:1.1rem;cursor:pointer;color:var(--ink)}
+.step button:hover{background:var(--box)}
+.step output{min-width:34px;text-align:center}
+.total{font:500 1.45rem 'EB Garamond',serif}
+.wabtn{display:block;text-align:center;background:var(--ink);color:#fff;text-decoration:none;padding:13px 10px;font-size:12px;font-weight:500;transition:.2s}
+.wabtn:hover{background:var(--gold)}
+/* reviews */
+.rv{margin-bottom:clamp(56px,8vw,110px)}
+.rv h2{font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.2;margin-bottom:28px}
+.rv h2 b{font-weight:400;color:var(--gold-d)}
+.revs{display:grid;gap:22px}
+@media(min-width:860px){.revs{grid-template-columns:repeat(3,1fr);gap:28px}}
+.rev{background:var(--box);padding:24px}
+.rev .st{color:var(--gold-d);letter-spacing:3px;font-size:12px}
+.rev p{font:400 1.15rem/1.4 'EB Garamond',serif;margin:10px 0 14px}
+.rev small{color:var(--muted);font-size:11px}
+/* dates band */
+.band{position:relative;min-height:56vh;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#fff;background:linear-gradient(135deg,#2c3a44,#6c8798);padding:48px clamp(16px,4vw,48px)}
+.band .bg{position:absolute;inset:0}.band .bg::after{content:"";position:absolute;inset:0;background:rgba(10,14,18,.45)}
+.band>*:not(.bg){position:relative}
+.band .label{color:#dcd3c6}
+.band h2{font-size:clamp(1.6rem,3vw,2.3rem);margin-bottom:20px}
+.pill{display:inline-block;background:#fff;color:var(--ink);padding:10px 22px;border-radius:50px;font-size:12px;font-weight:500;text-decoration:none;transition:.2s}
+.pill:hover{background:var(--gold);color:#fff}
+/* footer */
+footer{background:#0d0d0d;color:#e9e4dc;padding:36px clamp(16px,4vw,48px) 30px;display:grid;gap:26px;font-size:12px}
+@media(min-width:860px){footer{grid-template-columns:1.2fr 1fr 1fr}}
+footer h4{font:500 12px 'Inter';margin-bottom:10px}
+footer p{color:#a9a298;line-height:1.7}
+footer li{list-style:none;display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid #2a2a2a;padding:7px 0;color:#a9a298}
+footer li b{color:var(--gold);font-weight:400}
+footer a{color:var(--gold)}
+/* sticky wa */
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:60;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(250,248,245,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.sticky a{display:flex;justify-content:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;padding:14px;font-weight:500;font-size:13px;letter-spacing:.04em}
+@media(min-width:860px){.sticky{left:auto;right:22px;bottom:22px;padding:0;background:none;border:0;backdrop-filter:none}.sticky a{border-radius:50px;padding:13px 24px;box-shadow:0 10px 28px rgba(37,211,102,.4)}body{padding-bottom:0}}
+.rv-in{opacity:0;transform:translateY(18px);transition:.8s}.rv-in.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">UZZY HOMES</div>
+  <div class="r"><a href="#apartments">Apartments</a><a href="#reviews">Reviews</a><a href="#location">Location</a><a class="book" href="#top">Book Now</a></div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="bg"><img alt="Luxury serviced apartment living room" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1600&q=80" onerror="this.remove()"></div>
+  <h1 class="serif">Serviced 1, 2 &amp; 3-Bedroom Apartments in Magodo Phase 2</h1>
+  <p>24/7 Power<i>•</i>Starlink Wi-Fi<i>•</i>Armed Estate Security<i>•</i>15 Mins from Airport</p>
+  <form class="bar" onsubmit="return checkAvail(event)">
+    <div><label for="ci">Check-in Date</label><input type="date" id="ci" required></div>
+    <div><label for="co">Check-out Date</label><input type="date" id="co" required></div>
+    <div class="full"><label for="ty">Apartment Type</label><select id="ty"><option value="0">1-Bedroom Luxury Suite</option><option value="1">2-Bedroom Executive Apartment</option><option value="2">3-Bedroom Family Penthouse</option></select></div>
+    <button type="submit">Check Availability</button>
+    <div class="msg" id="msg"></div>
+  </form>
+</header>
+
+<main>
+  <div class="intro rv-in">
+    <div class="label">Apartments</div>
+    <h2 class="serif">Experience Uzzy Homes.</h2>
+    <a class="lnk" href="#apartments">View all apartments</a>
+  </div>
+
+  <div class="pad">
+    <div class="gal rv-in">
+      <figure class="g1"><div class="im"><img alt="Living room" loading="lazy" src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=700&q=80" onerror="this.remove()"></div><figcaption>Bright, fully furnished living room</figcaption></figure>
+      <figure class="g2"><div class="im"><img alt="Bedroom" loading="lazy" src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=500&q=80" onerror="this.remove()"></div><figcaption>Hotel-grade bedroom</figcaption></figure>
+      <figure class="g3"><div class="im"><img alt="Apartment interior" loading="lazy" src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80" onerror="this.remove()"></div><figcaption>Modern fitted kitchen</figcaption></figure>
+      <figure class="g4"><div class="im"><img alt="Balcony and lounge" loading="lazy" src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&w=700&q=80" onerror="this.remove()"></div><figcaption>Private balcony and lounge</figcaption></figure>
+    </div>
+
+    <div class="about rv-in">
+      <div class="label">About</div>
+      <p class="big serif">Tucked inside gated Magodo Phase 2, Uzzy Homes offers a serviced retreat with constant power, fast Starlink Wi-Fi and round-the-clock security.</p>
+      <p class="sm serif"><a class="lnk" href="#location">Read about the location</a> to see how close you are to the airport, Ikeja City Mall and the business district.</p>
+    </div>
+
+    <div id="apartments" class="rv-in">
+      <div class="label">Our Residences</div>
+      <h2 class="serif" style="font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:28px">Choose your apartment</h2>
+      <div class="units" id="units"></div>
+    </div>
+
+    <div class="rv" id="reviews">
+      <div class="label">Reviews</div>
+      <h2 class="serif rv-in"><b>5.0</b> ★★★★★ on Google. Our guests say it best.</h2>
+      <div class="revs">
+        <div class="rev rv-in"><div class="st">★★★★★</div><p>“Spotless from the moment we walked in. Fresh linen, sparkling kitchen and a hotel-level finish. Easily the cleanest shortlet I've used in Lagos.”</p><small>Chioma A. · Business traveler</small></div>
+        <div class="rev rv-in"><div class="st">★★★★★</div><p>“Light never went off once in five days. Power and Starlink Wi-Fi were rock solid, so I worked remotely without a single worry.”</p><small>Tunde O. · Remote worker</small></div>
+        <div class="rev rv-in"><div class="st">★★★★★</div><p>“Magodo Phase 2 felt very safe. Gated estate, armed security and quiet streets. We travelled with our kids and slept easy.”</p><small>The Bakare Family</small></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="band">
+    <div class="bg"><img alt="" loading="lazy" src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1600&q=80" onerror="this.remove()"></div>
+    <div class="label">Uzzy Homes</div>
+    <h2 class="serif">Dates Available This Season</h2>
+    <a class="pill" href="#top">Book now</a>
+  </section>
+</main>
+
+<footer id="location">
+  <div><h4>Uzzy Homes</h4><p>Serviced shortlet apartments<br>Magodo Phase 2, Lagos, Nigeria</p><p style="margin-top:14px">© 2026 Uzzy Homes. All rights reserved.</p></div>
+  <div><h4>Location</h4><ul><li>Murtala Muhammed Airport <b>≈ 15 mins</b></li><li>Ikeja City Mall <b>≈ 15 mins</b></li><li>Ikeja GRA <b>≈ 20 mins</b></li></ul></div>
+  <div><h4>Contact</h4><p><a id="waLoc" target="_blank" rel="noopener">Chat with us on WhatsApp</a><br>hello@uzzyhomes.com</p></div>
+</footer>
+
+<div class="sticky"><a id="waSticky" target="_blank" rel="noopener">💬 BOOK ON WHATSAPP</a></div>
+
+<script>
+// ===== EDIT ME =====
+const WA_NUMBER = "2348166551127"; // your WhatsApp number, country code first, no +
+const UNITS = [
+  {name:"1-Bedroom Luxury Suite",price:85000,desc:"Ideal for solo business travelers & couples.",img:"https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=900&q=80"},
+  {name:"2-Bedroom Executive Apartment",price:100000,desc:"Spacious living area, modern fitted kitchen, balcony.",img:"https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80"},
+  {name:"3-Bedroom Family Penthouse",price:120000,desc:"Full family comfort, ensuite rooms, dedicated workspace.",img:"https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=900&q=80"}
+];
+// ===================
+const N = n => "₦" + n.toLocaleString("en-NG");
+const wa = t => `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(t)}`;
+const nights = UNITS.map(() => 1);
+const grid = document.getElementById("units");
+
+UNITS.forEach((u,i) => {
+  const c = document.createElement("article");
+  c.className = "unit"; c.id = "unit"+i;
+  c.innerHTML = `
+    <div class="im"><img src="${u.img}" alt="${u.name}" loading="lazy" onerror="this.remove()"></div>
+    <h3 class="serif">${u.name}</h3>
+    <div class="price">${N(u.price)} <small>/ night</small></div>
+    <p>${u.desc}</p>
+    <div class="calc">
+      <div class="row"><span>Nights</span><div class="step"><button type="button" data-d="-1" aria-label="Fewer nights">−</button><output id="n${i}">1</output><button type="button" data-d="1" aria-label="More nights">+</button></div></div>
+      <div class="row"><span>Total</span><span class="total" id="t${i}"></span></div>
+      <a class="wabtn" id="b${i}" target="_blank" rel="noopener">Calculate Stay &amp; Book on WhatsApp</a>
+    </div>`;
+  grid.appendChild(c);
+  c.querySelectorAll(".step button").forEach(b => b.onclick = () => setN(i, nights[i] + +b.dataset.d));
+});
+
+function setN(i, v){
+  nights[i] = Math.min(30, Math.max(1, v));
+  const u = UNITS[i], total = u.price * nights[i];
+  document.getElementById("n"+i).textContent = nights[i];
+  document.getElementById("t"+i).textContent = N(total);
+  const d = ci.value ? ` Check-in: ${ci.value}.` : "";
+  document.getElementById("b"+i).href = wa(`Hello Uzzy Homes! I'd like to book the ${u.name} for ${nights[i]} night${nights[i]>1?"s":""} at ${N(u.price)}/night. Total: ${N(total)}.${d} Is it available?`);
+}
+
+const ci = document.getElementById("ci"), co = document.getElementById("co");
+const iso = d => d.toISOString().slice(0,10);
+ci.min = iso(new Date()); ci.value = iso(new Date(Date.now()+864e5));
+co.min = ci.value; co.value = iso(new Date(Date.now()+2*864e5));
+ci.onchange = () => { const m = iso(new Date(new Date(ci.value).getTime()+864e5)); co.min = m; if(co.value <= ci.value) co.value = m; UNITS.forEach((_,i)=>setN(i,nights[i])); };
+UNITS.forEach((_,i)=>setN(i,1));
+
+function checkAvail(e){
+  e.preventDefault();
+  const i = +document.getElementById("ty").value;
+  const n = Math.round((new Date(co.value) - new Date(ci.value)) / 864e5);
+  if(n < 1){ document.getElementById("msg").textContent = "Check-out must be after check-in."; return false; }
+  setN(i, n);
+  document.getElementById("msg").textContent = `Good news: ${UNITS[i].name} for ${n} night${n>1?"s":""} is ready to book below.`;
+  document.querySelectorAll(".unit").forEach(c => c.classList.remove("hl"));
+  const card = document.getElementById("unit"+i);
+  card.classList.add("hl");
+  card.scrollIntoView({behavior:"smooth", block:"center"});
+  return false;
+}
+
+const gen = wa("Hello Uzzy Homes! I'd like to make a booking enquiry.");
+["waSticky","waLoc"].forEach(id => document.getElementById(id).href = gen);
+
+const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add("on"); io.unobserve(e.target);} }), {threshold:.1});
+document.querySelectorAll(".rv-in").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
